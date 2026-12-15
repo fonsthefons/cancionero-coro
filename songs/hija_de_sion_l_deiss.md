@@ -155,12 +155,18 @@ score: |
   "Eb"x6x6x4 [|] x2 [|] "Ab"x6x2 [|] "Db"x2 "Ab"x4 |]
 ---
 
+           Ab  Bbm7  Ab Fm          Db          Cm
 ¡Hija de Sion, alégrate porque el Señor está en ti,
+Eb   Bbm   Ab              Ab  Bbm7
 Salvador y Rey! ¡Hija de Sion,
+Ab Fm          Db          Cm  Eb   Bbm   Ab
 te porque el Señor está en ti, Salvador y Rey!
 
+                         Fm        Ab         Db6
 1. Álzate y resplandece, porque viene tu luz, sobre ti se alza la gloria del Señor
+Ab             Db
 mientras las tinieblas se extienden por la tierra
+Eb      Ab  Db            Ab
 y yacen los pueblos en densa oscuridad.
 
 2. Hacia tu luz caminarán las naciones y los reyes al fulgor de tu aurora.
