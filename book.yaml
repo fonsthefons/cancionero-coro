@@ -1,0 +1,7 @@
+# Settings of this song book. Every setting is explained in the builder's
+# builder/book.py (DEFAULTS). Rebuild after changing them.
+
+title: Cancionero Coro
+storage_key: cancionero-coro
+lang: es
+one_song_view: true
